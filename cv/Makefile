@@ -1,7 +1,7 @@
-VARIANTS := cv cv-architect
-SOURCES  := base.tex awesome-cv.cls $(wildcard lib/*.tex architect/*.tex)
+DOCS    := cv cv-architect coverletter-architect
+SOURCES := base.tex preamble.tex awesome-cv.cls $(wildcard lib/*.tex architect/*.tex)
 
-all: $(VARIANTS:%=%.pdf)
+all: $(DOCS:%=%.pdf)
 
 %.pdf: %.tex $(SOURCES)
 	lualatex -interaction=nonstopmode -halt-on-error $<

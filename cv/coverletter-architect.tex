@@ -1,0 +1,68 @@
+%!TEX TS-program = lualatex
+%!TEX encoding = UTF-8 Unicode
+% Software Architect cover letter. Fill in the three values below per
+% application, and the "Why" paragraph near the end of the letter.
+\newcommand{\company}{[Company]}
+\newcommand{\role}{Software Architect}
+\newcommand{\recipientperson}{Hiring Team}
+
+\newcommand{\cvposition}{Software Architect}
+\input{preamble.tex}
+
+
+%-------------------------------------------------------------------------------
+%	LETTER INFORMATION
+%-------------------------------------------------------------------------------
+\recipient
+  {\recipientperson}
+  {\company}
+\letterdate{\daymonthyear}
+\lettertitle{Application for the position of \role}
+\letteropening{Dear \recipientperson,}
+\letterclosing{Kind regards,}
+\letterenclosure[Attached]{Curriculum Vitae}
+
+
+%-------------------------------------------------------------------------------
+\begin{document}
+
+\makecvheader
+
+\makecvfooter
+  {\monthyear}
+  {Panagiotis Zografos~~~·~~~Cover Letter}
+  {}
+
+\makelettertitle
+
+%-------------------------------------------------------------------------------
+%	LETTER CONTENT
+%-------------------------------------------------------------------------------
+\begin{cvletter}
+
+I am applying for the \role{} position at \company. I am a software architect and engineer with over 20 years of experience designing and building enterprise systems for European organisations in the public and private sectors. I am a Microsoft Certified Azure Solutions Architect Expert.
+
+\lettersection{Architecture in Practice}
+Architecture has been central to my last three roles.
+
+At the European Patent Office I designed the integration between EPO's cloud-native microservices and the existing systems of the Greek National Patent Office, and provisioned the Azure infrastructure with Terraform. The project had stalled when I joined. It reached production within 6 months.
+
+At Volvo Cars I designed and implemented a corporate-wide ``Kafka-as-a-Service'' platform on Azure. I designed it for high availability across zones, with disaster recovery. I built self-service onboarding and access control through Entra ID, so engineering teams could adopt the platform on their own. As the Apache Kafka SME, I defined the migration frameworks and guided teams through the move from legacy systems.
+
+At Intrasoft International, as Lead Software Engineer, I architected enterprise solutions for EU projects and stayed with them from initial build through ongoing maintenance. I analysed the system requirements, turned them into task specifications, and provided the technical assessments and effort estimations for large-scale development. I built and led the engineering team that delivered them, and implemented the critical parts of the application myself.
+
+\lettersection{How I Work}
+I stay hands-on. I design a system and then help build it, in Java and across the full stack, and I own it end to end from architecture to production. I lead teams technically, and I am used to giving them a design they can deliver.
+
+\lettersection{Why \company}
+[Two or three sentences for this application: what \company{} is building, and which part of the experience above fits it.]
+
+I would welcome the chance to discuss the role. Thank you for your time.
+
+\end{cvletter}
+
+
+%-------------------------------------------------------------------------------
+\makeletterclosing
+
+\end{document}
